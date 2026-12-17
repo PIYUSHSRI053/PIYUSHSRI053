@@ -107,6 +107,62 @@ Full booking flow: sign in, pick a show, choose seats and pay.
 
 <img src="./assets/divider.svg" width="100%"/>
 
+## 🧩 More Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AutoStream AI Agent
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Agentic_AI-8A2BE2?style=flat-square"/> <img src="https://img.shields.io/badge/RAG-00C896?style=flat-square"/>
+
+Conversational agent that answers product questions, detects user intent and captures high-intent users as leads, with multi-turn state tracking.
+
+<a href="https://github.com/PIYUSHSRI053/autostream-agent"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 Source-to-Target Reconciliation
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/> <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white"/>
+
+Data pipeline that compares 103,886 payment records against a transformed table, finds every mismatch with SQL, writes an exception report and an AI incident summary. 8 tests included.
+
+<a href="https://github.com/PIYUSHSRI053/Source_to_Target_Reconciliation"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Student Placement Predictor
+
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+
+ML app that predicts placement chances from study hours, attendance, scores and habits, trained on 10,000 student records.
+
+<a href="https://github.com/PIYUSHSRI053/Student_Placement"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📬 Contact Form App
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+
+Responsive contact form with client-side validation, user alerts and a Node.js backend.
+
+<a href="https://contactform-ecru.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00C896?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/PIYUSHSRI053/contactForm"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</td>
+</tr>
+</table>
+
+<img src="./assets/divider.svg" width="100%"/>
+
 ## 🛠️ Tech Stack
 
 **Languages**
@@ -148,7 +204,7 @@ Full booking flow: sign in, pick a show, choose seats and pay.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="./assets/highlights.svg"/>
+  <img height="180" src="./assets/highlights.svg"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PIYUSHSRI053&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ffaa&icon_color=00ffaa&text_color=c9d1d9&ring_color=00ffaa"/>
 </p>
 
