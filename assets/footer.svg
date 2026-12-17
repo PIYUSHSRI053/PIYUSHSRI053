@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+  <style>
+    .w1 { fill: #00ffaa; opacity: 0.18; animation: slide 9s linear infinite; }
+    .w2 { fill: #1d9e75; opacity: 0.35; animation: slide 6s linear infinite reverse; }
+    .w3 { fill: #0f6e56; opacity: 0.9; animation: slide 12s linear infinite; }
+    .t { font: 500 16px 'Segoe UI', Ubuntu, Arial, sans-serif; fill: #9fe1cb; animation: blink 2.5s ease-in-out infinite; }
+    @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+    @keyframes blink { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+  </style>
+  <g class="w1"><path d="M0 40 Q150 10 300 40 T600 40 T900 40 T1200 40 T1500 40 T1800 40 T2100 40 T2400 40 V110 H0 Z"/></g>
+  <g class="w2"><path d="M0 60 Q150 35 300 60 T600 60 T900 60 T1200 60 T1500 60 T1800 60 T2100 60 T2400 60 V110 H0 Z"/></g>
+  <g class="w3"><path d="M0 80 Q150 62 300 80 T600 80 T900 80 T1200 80 T1500 80 T1800 80 T2100 80 T2400 80 V110 H0 Z"/></g>
+  <text class="t" x="600" y="100" text-anchor="middle">Thanks for visiting ✦</text>
+</svg>

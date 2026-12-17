@@ -1,5 +1,5 @@
 <!-- ===================== HEADER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00ffaa&height=180&animation=fadeIn&section=header&text=Piyush%20Srivastava&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI%2FML%20%26%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
+<img src="./assets/header.svg" width="100%"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=00FFAA&center=true&vCenter=true&width=650&lines=RAG+chatbots+%E2%80%A2+LLM+apps+%E2%80%A2+Computer+Vision;Ex-AI%2FML+Intern+%40+Delhi+Metro+Rail+Corporation;Building+AI+products+that+actually+ship+%F0%9F%9A%80" alt="Typing SVG" />
@@ -156,7 +156,7 @@ Full booking flow: sign in, pick a show, choose seats and pay.
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PIYUSHSRI053&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PIYUSHSRI053&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com/?user=PIYUSHSRI053&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
@@ -164,4 +164,4 @@ Full booking flow: sign in, pick a show, choose seats and pay.
 </p>
 
 <!-- ===================== FOOTER ===================== -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffaa,50:203a43,100:0f2027&height=110&section=footer&animation=twinkling" width="100%"/>
+<img src="./assets/footer.svg" width="100%"/>
