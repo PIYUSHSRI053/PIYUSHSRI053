@@ -12,19 +12,15 @@
   <img src="https://komarev.com/ghpvc/?username=PIYUSHSRI053&style=for-the-badge&color=00c896&label=PROFILE+VIEWS"/>
 </p>
 
----
+<img src="./assets/divider.svg" width="100%"/>
 
 ## 👨‍💻 About Me
 
-```python
-class Piyush:
-    education  = "B.Tech IT @ MMMUT Gorakhpur (CGPA 8.26)"
-    experience = "AI/ML Intern @ Delhi Metro Rail Corporation (DMRC)"
-    focus      = ["LLMs & RAG", "Computer Vision", "Full-Stack Web Apps"]
-    currently  = "Building AI products and looking for internship roles"
-```
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%"/>
+</p>
 
----
+<img src="./assets/divider.svg" width="100%"/>
 
 ## 💼 Experience
 
@@ -34,7 +30,7 @@ class Piyush:
 - Compared **TF-IDF, Word2Vec and Sentence Transformers**: Sentence Transformers found the right chapter first **92%** of the time
 - Used the **Gemini and OpenAI APIs** to write answers with the source chapter and page shown
 
----
+<img src="./assets/divider.svg" width="100%"/>
 
 ## 🚀 Featured Projects
 
@@ -109,7 +105,7 @@ Full booking flow: sign in, pick a show, choose seats and pay.
 </tr>
 </table>
 
----
+<img src="./assets/divider.svg" width="100%"/>
 
 ## 🛠️ Tech Stack
 
@@ -137,7 +133,7 @@ Full booking flow: sign in, pick a show, choose seats and pay.
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" height="40"/>
 </p>
 
----
+<img src="./assets/divider.svg" width="100%"/>
 
 ## 🏆 Competitive Programming
 
@@ -147,13 +143,13 @@ Full booking flow: sign in, pick a show, choose seats and pay.
   <img src="https://img.shields.io/badge/HackerRank-5★_C%2B%2B-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
 </p>
 
----
+<img src="./assets/divider.svg" width="100%"/>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PIYUSHSRI053&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true&hide=prs,issues,contribs"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PIYUSHSRI053&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PIYUSHSRI053&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=00ffaa&icon_color=00ffaa&text_color=c9d1d9&ring_color=00ffaa&hide_rank=true&hide=prs,issues,contribs"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PIYUSHSRI053&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ffaa&icon_color=00ffaa&text_color=c9d1d9&ring_color=00ffaa"/>
 </p>
 
 
