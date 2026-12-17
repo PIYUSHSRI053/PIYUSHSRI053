@@ -148,7 +148,7 @@ Full booking flow: sign in, pick a show, choose seats and pay.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PIYUSHSRI053&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=00ffaa&icon_color=00ffaa&text_color=c9d1d9&ring_color=00ffaa&hide_rank=true&hide=prs,issues,contribs"/>
+  <img height="165" src="./assets/highlights.svg"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PIYUSHSRI053&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ffaa&icon_color=00ffaa&text_color=c9d1d9&ring_color=00ffaa"/>
 </p>
 
