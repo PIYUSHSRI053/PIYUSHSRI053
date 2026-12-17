@@ -44,4 +44,124 @@ class Piyush:
 
 ### 🤖 AI Interviewer
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=p
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Groq_LLM-F55036?style=flat-square"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/RAG-8A2BE2?style=flat-square"/>
+
+Upload a resume and an AI interviewer asks about **your own projects** by video avatar or text chat, then scores you out of 100.
+
+- RAG pipeline with follow-up questions and weighted scoring
+- Camera + tab-switch proctoring, ends after 5 warnings
+- JWT auth, deployed on Vercel
+
+<a href="https://ai-interviewer-piyush.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00C896?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/PIYUSHSRI053/ai-interviewer"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🚦 AI Smart Traffic Control
+
+<img src="https://img.shields.io/badge/YOLO11-00FFFF?style=flat-square&logoColor=black"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+
+Detects vehicles per lane and sets each lane's **green time (5–30 s)** based on traffic, weighted by vehicle type.
+
+- Compared YOLO11, Faster R-CNN and RetinaNet
+- **YOLO11: 0.887 mAP50 · 0.85 F1 · 26 FPS**
+- Accident alert using a classifier + stopped-vehicle tracking (SORT)
+
+<a href="https://trafficmanagement-74cxnjxgnwr7mpjqz7b7vm.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/></a>
+<a href="https://github.com/PIYUSHSRI053/Traffic_Management"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚇 DMRC HR Chatbot
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/> <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+
+Live RAG app built during my DMRC internship. Answers HR questions from the **4 best-matching passages** with chapter and page shown.
+
+- Falls back to the original HR text if Gemini fails
+- Marks answers not from the manual as "general knowledge"
+- Retrieval compared across TF-IDF, Word2Vec, Sentence Transformers
+
+<a href="https://dmrchrchatbot-k6phu6we7tthg3wecjshoa.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/></a>
+<a href="https://github.com/PIYUSHSRI053/DMRC_HR_Chatbot"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎟️ Movie Ticket Booking (MERN)
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+
+Full booking flow: sign in, pick a show, choose seats and pay.
+
+- Unpaid seats released automatically after **10 minutes**
+- REST API built with Node.js and Express
+- Admin-only panel to add shows and track bookings and revenue
+
+<a href="https://bookyourticket.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00C896?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/PIYUSHSRI053/Movie-Ticket-Project"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,java&theme=dark"/>
+</p>
+
+**AI / ML**
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="40"/>
+  <img src="https://img.shields.io/badge/RAG_%7C_LLMs-8A2BE2?style=for-the-badge" height="40"/>
+</p>
+
+**Web, Databases & Cloud**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,html,css,mongodb,mysql,postgres,vercel&theme=dark"/>
+</p>
+
+**Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" height="40"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" height="40"/>
+</p>
+
+---
+
+## 🏆 Competitive Programming
+
+<p>
+  <img src="https://img.shields.io/badge/CodeChef-Max_1521-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LeetCode-200%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  <img src="https://img.shields.io/badge/HackerRank-5★_C%2B%2B-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PIYUSHSRI053&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PIYUSHSRI053&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PIYUSHSRI053&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PIYUSHSRI053&theme=tokyo-night&hide_border=true&area=true"/>
+</p>
+
+<!-- ===================== FOOTER ===================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffaa,50:203a43,100:0f2027&height=110&section=footer&animation=twinkling" width="100%"/>
