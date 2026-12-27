@@ -113,29 +113,6 @@ Full booking flow: sign in, pick a show, choose seats and pay.
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 AutoStream AI Agent
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Agentic_AI-8A2BE2?style=flat-square"/> <img src="https://img.shields.io/badge/RAG-00C896?style=flat-square"/>
-
-Conversational agent that answers product questions, detects user intent and captures high-intent users as leads, with multi-turn state tracking.
-
-<a href="https://github.com/PIYUSHSRI053/autostream-agent"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Source-to-Target Reconciliation
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/> <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white"/>
-
-Data pipeline that compares 103,886 payment records against a transformed table, finds every mismatch with SQL, writes an exception report and an AI incident summary. 8 tests included.
-
-<a href="https://github.com/PIYUSHSRI053/Source_to_Target_Reconciliation"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
 ### 🎓 Student Placement Predictor
 
