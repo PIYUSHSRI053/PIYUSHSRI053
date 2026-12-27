@@ -131,6 +131,7 @@ ML app that predicts placement chances from study hours, attendance, scores and 
 
 Naive Bayes model that labels an email as spam or not spam and shows the words behind each result. **98.5% accuracy · 98.9% precision** on 1,139 test emails.
 
+<a href="https://email-spam-or-not-doeevszw9zuzwyaky9jek2.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/></a>
 <a href="https://github.com/PIYUSHSRI053/Email-spam-or-not"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
