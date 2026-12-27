@@ -125,14 +125,13 @@ ML app that predicts placement chances from study hours, attendance, scores and 
 </td>
 <td width="50%" valign="top">
 
-### 📬 Contact Form App
+### 📧 Email Spam Classifier
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/NLTK-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
 
-Responsive contact form with client-side validation, user alerts and a Node.js backend.
+Naive Bayes model that labels an email as spam or not spam and shows the words behind each result. **98.5% accuracy · 98.9% precision** on 1,139 test emails.
 
-<a href="https://contactform-ecru.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-00C896?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://github.com/PIYUSHSRI053/contactForm"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/PIYUSHSRI053/Email-spam-or-not"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
