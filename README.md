@@ -120,6 +120,7 @@ Full booking flow: sign in, pick a show, choose seats and pay.
 
 ML app that predicts placement chances from study hours, attendance, scores and habits, trained on 10,000 student records.
 
+<a href="https://studentplacement-gxwec5gtxspeky3o72dcg5.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/></a>
 <a href="https://github.com/PIYUSHSRI053/Student_Placement"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
